@@ -72,12 +72,6 @@ sudo mv xplorer/xplorer /usr/local/bin/
 **Windows:**
 Extract the zip and add the `xplorer` directory to your `PATH`.
 
-### Codify installation
-
-Codify provides multi-language L/N/C/P function metrics over tree-sitter. Install the Homebrew formula `xplorerhq/dist/codify`; the executable remains `codify-rs`.
-
-Legacy users must uninstall the old `codify-rs` formula before installing the distinct `codify` formula. There is no automatic migration.
-
 ## Quick Start
 
 ### TUI (Interactive Terminal UI)
